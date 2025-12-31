@@ -6,7 +6,7 @@ import desktopHero from "../../images/desktop/image-hero.jpg";
 
 const Hero = () => {
   return (
-    <section className="relative text-white px-30 min-h-screen">
+    <section className="relative text-white px-30 md:pb-40">
       {/* Mobile background */}
       <div
         className="absolute inset-0 bg-cover bg-no-repeat md:hidden"
@@ -25,7 +25,7 @@ const Hero = () => {
       {/* Content */}
       <div className="relative z-10">
         <Nav />
-        <h1 className="uppercase border-2 max-w-md text-5xl mt-14 mx-3 p-5">
+        <h1 className="uppercase border-2 max-w-md md:max-w-xl text-5xl md:p-7 md:text-6xl mt-14 mx-3 md:mx-0 p-5">
           immersive experiences that deliver
         </h1>
       </div>
