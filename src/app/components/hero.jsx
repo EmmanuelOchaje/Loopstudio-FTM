@@ -6,7 +6,7 @@ import desktopHero from "../../images/desktop/image-hero.jpg";
 
 const Hero = () => {
   return (
-    <section className="relative text-white px-30 md:pb-40">
+    <section className="relative text-white px-30 md:pb-40 ">
       {/* Mobile background */}
       <div
         className="absolute inset-0 bg-cover bg-no-repeat md:hidden"
